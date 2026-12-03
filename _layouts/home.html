@@ -16,6 +16,27 @@ layout: academic
   <h2 id="journal-publications">Publications</h2>
   {% include publication-list.html category='publications' %}
 </section>
+<section id="talks" class="academic-section" aria-labelledby="talks-title">
+  <h2 id="talks-title">Talks</h2>
+  <ul class="talk-list" role="list">
+    {% for talk in site.data.talks %}
+    <li class="talk-entry">
+      <span class="talk-date">{{ talk.date | escape }}</span>
+      <div>
+        <h3>
+          {% if talk.url %}
+          <a href="{{ talk.url | escape }}">{{ talk.conference | escape }}</a>
+          {% else %}
+          {{ talk.conference | escape }}
+          {% endif %}
+          {% if talk.upcoming %}<span class="talk-status">(Upcoming)</span>{% endif %}
+        </h3>
+        <p class="talk-location">{{ talk.location | escape }}</p>
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
 <section id="teaching" class="academic-section" aria-labelledby="teaching-title">
   <h2 id="teaching-title">Teaching</h2>
   <ul class="teaching-list">

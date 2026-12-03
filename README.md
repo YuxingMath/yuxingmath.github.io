@@ -2,7 +2,7 @@
 
 A single-page academic website hosted at [yuxingmath.github.io](https://yuxingmath.github.io/), built with Jekyll for GitHub Pages.
 
-The page has a profile sidebar, a short biography, and three anchor-linked sections: Preprints, Publications, and Teaching. Light purple accents complement the simple layout. Names and affiliations are not repeated in a header or footer.
+The page has a profile sidebar, a short biography, and four anchor-linked sections: Preprints, Publications, Talks, and Teaching. Light purple accents complement the simple layout. Names and affiliations are not repeated in a header or footer.
 
 ## Editing
 
@@ -12,6 +12,7 @@ The page has a profile sidebar, a short biography, and three anchor-linked secti
 | Page sections | `_layouts/home.html` |
 | Section links | `_data/navigation.yml` |
 | Papers | `_publications/` |
+| Talks | `_data/talks.yml` |
 | Teaching entries | `_data/teaching.yml` |
 | Profile links and portrait | `_config.yml` |
 | Downloadable CV | `assets/pdf/CV_yuxing.pdf` |
@@ -36,6 +37,6 @@ bundle install
 bundle exec jekyll serve
 ```
 
-For a production build, run `bundle exec jekyll build`. Check the three section anchors, paper links, mobile layout, and old-URL redirects before merging. No JavaScript is required by the page.
+For a production build, run `bundle exec jekyll build`. Check the section anchors, paper links, mobile layout, and old-URL redirects before merging. No JavaScript is required by the page.
 
 GitHub Pages publishes from the configured repository branch. This repository began with the Academic Pages template; its MIT license is retained in `LICENSE`.

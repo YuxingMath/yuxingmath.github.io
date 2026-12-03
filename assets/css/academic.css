@@ -41,6 +41,20 @@ h1, h2, h3 { margin: 0; font-family: var(--serif); font-weight: 400; line-height
 .paper-coauthors, .paper-venue { font-size: 14px; line-height: 1.85; margin: 0; }
 .paper-coauthors { color: var(--muted); }
 .paper-venue { margin-top: 4px; color: var(--ink); }
+.talk-list { list-style: none; margin: 19px 0 0; padding: 0; }
+.talk-entry {
+  display: grid;
+  grid-template-columns: 11.5rem minmax(0, 1fr);
+  column-gap: 24px;
+  align-items: baseline;
+}
+.talk-entry + .talk-entry { margin-top: 18px; }
+.talk-date { color: var(--purple); font-size: 15px; font-weight: 500; }
+.talk-entry h3 { font: 600 17px/1.5 var(--sans); letter-spacing: normal; }
+.talk-entry h3 a { color: inherit; }
+.talk-location, .talk-status { color: var(--muted); font-size: 14px; }
+.talk-location { margin: 3px 0 0; }
+.talk-status { font-weight: 400; white-space: nowrap; }
 .teaching-list { margin: 19px 0 0; padding-left: 20px; font-size: 16px; }
 .teaching-list li { padding-left: 3px; margin-bottom: 9px; }
 .course-name { font-weight: 500; }
@@ -87,6 +101,9 @@ h1, h2, h3 { margin: 0; font-family: var(--serif); font-weight: 400; line-height
   .academic-section h2, .biography h2 { font-size: 25px; }
   .publication-entry h3 { font-size: 21px; }
   .publication-entry { padding-top: 18px; }
+}
+@media (max-width: 560px) {
+  .talk-entry { grid-template-columns: minmax(0, 1fr); row-gap: 2px; }
 }
 @media (max-width: 390px) {
   .site-shell { padding-inline: 20px; }
