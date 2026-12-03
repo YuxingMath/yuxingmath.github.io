@@ -32,6 +32,15 @@ layout: academic
           {% if talk.upcoming %}<span class="talk-status">(Upcoming)</span>{% endif %}
         </h3>
         <p class="talk-location">{{ talk.location | escape }}</p>
+        {% if talk.topic %}
+        <p class="talk-topic">
+          {% if talk.topic_url %}
+          <a href="{{ talk.topic_url | escape }}">{{ talk.topic | escape }}</a>
+          {% else %}
+          {{ talk.topic | escape }}
+          {% endif %}
+        </p>
+        {% endif %}
       </div>
     </li>
     {% endfor %}

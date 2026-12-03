@@ -52,8 +52,8 @@ h1, h2, h3 { margin: 0; font-family: var(--serif); font-weight: 400; line-height
 .talk-date { color: var(--purple); font-size: 15px; font-weight: 500; }
 .talk-entry h3 { font: 600 17px/1.5 var(--sans); letter-spacing: normal; }
 .talk-entry h3 a { color: inherit; }
-.talk-location, .talk-status { color: var(--muted); font-size: 14px; }
-.talk-location { margin: 3px 0 0; }
+.talk-location, .talk-status, .talk-topic { color: var(--muted); font-size: 14px; }
+.talk-location, .talk-topic { margin: 3px 0 0; }
 .talk-status { font-weight: 400; white-space: nowrap; }
 .teaching-list { margin: 19px 0 0; padding-left: 20px; font-size: 16px; }
 .teaching-list li { padding-left: 3px; margin-bottom: 9px; }

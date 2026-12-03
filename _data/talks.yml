@@ -3,7 +3,11 @@
   url: https://www.siam.org/conferences-events/siam-conferences/fm27/
   location: Arlington, USA
   upcoming: true
+  topic: Decentralized Stochastic Control with Multiple Agents in the non-markovian setting
 
 - date: April 27–30, 2026
   conference: Conference on Stochastic Control and Games for Risk and Regulation
+  url: https://sites.google.com/view/conferencehammamet2026/home
   location: Hammamet, Tunisia
+  topic: Backward SDE characterization of the finite horizon Principal-Agent problem
+  topic_url: https://arxiv.org/abs/2608.22818
